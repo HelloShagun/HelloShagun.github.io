@@ -178,3 +178,15 @@ body-classes: research
 :::
 
 :::
+
+```{=html}
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var map = { floods: 'Floods', subsidence: 'Land subsidence', lakes: 'Lakes & reservoirs', collaborations: 'Collaborations' };
+  var want = map[location.hash.slice(1)];
+  if (!want) return;
+  var tab = Array.from(document.querySelectorAll('.research-tabs [role="tab"]')).find(function (t) { return t.textContent.trim() === want; });
+  if (tab) { tab.click(); setTimeout(function () { tab.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 150); }
+});
+</script>
+```

@@ -1,0 +1,18 @@
+---
+title: "Contact"
+pagetitle: "Contact – Shagun Garg"
+body-classes: contactpage
+---
+
+I'm always happy to hear about collaborations, talks, student projects and media requests. Email is the best way to reach me.
+
+```{=html}
+<ul class="contact-list">
+  <li><span class="c-lbl">Email</span><span><a href="mailto:sg2009@cam.ac.uk">sg2009@cam.ac.uk</a></span></li>
+  <li><span class="c-lbl">Address</span><span>Department of Engineering, University of Cambridge<br>Trumpington Street, Cambridge CB2 1PZ, United Kingdom</span></li>
+  <li><span class="c-lbl">Google Scholar</span><span><a href="https://scholar.google.com/citations?user=l-PspUEAAAAJ">scholar.google.com</a></span></li>
+  <li><span class="c-lbl">LinkedIn</span><span><a href="https://www.linkedin.com/in/shagungarg1511">linkedin.com/in/shagungarg1511</a></span></li>
+  <li><span class="c-lbl">ORCID</span><span><a href="https://orcid.org/0000-0002-2594-2657">0000-0002-2594-2657</a></span></li>
+  <li><span class="c-lbl">GitHub</span><span><a href="https://github.com/HelloShagun">github.com/HelloShagun</a></span></li>
+</ul>
+```

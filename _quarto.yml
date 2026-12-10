@@ -12,6 +12,7 @@ website:
   site-url: "https://helloshagun.github.io"
   description: "Shagun Garg – Earth observation researcher at the University of Cambridge. Floods, lakes and land subsidence from space."
   favicon: images/favicon.svg
+  search: false
   navbar:
     background: "#fbfaf6"
     foreground: "#1b2027"
@@ -26,6 +27,8 @@ website:
         text: Awards
       - href: news.qmd
         text: News
+      - href: contact.qmd
+        text: Contact
       # - href: files/Shagun_Garg_CV.pdf   # re-enable once the CV PDF is in files/
       #   text: CV
   page-footer:

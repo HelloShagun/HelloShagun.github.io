@@ -4,9 +4,19 @@ pagetitle: "News – Shagun Garg"
 body-classes: newspage
 ---
 
-::: {.news-intro}
-Papers, talks, awards, press and other milestones. To add an item, copy a line and put it at the top of its year.
-:::
+<!-- To add an item: copy a line and put it at the top of its year. The [Tag]{.tag .t-...} sets which filter it appears under. -->
+
+```{=html}
+<div class="news-filter" role="toolbar" aria-label="Filter news">
+  <button class="on" data-f="all">All</button>
+  <button data-f="paper">Papers</button>
+  <button data-f="talk">Talks</button>
+  <button data-f="award">Awards</button>
+  <button data-f="press write">Press &amp; writing</button>
+  <button data-f="role">Positions</button>
+  <button data-f="service teach">Service &amp; teaching</button>
+</div>
+```
 
 ## 2026 {.year}
 
@@ -79,3 +89,27 @@ Papers, talks, awards, press and other milestones. To add an item, copy a line a
 - [Award]{.tag .t-award} 2019: **DAAD scholarship** for a master's thesis at Leibniz University Hannover (InSAR subsidence in Delhi).
 - [Role]{.tag .t-role} 2018: Research intern at **IIT Bombay**, groundwater trends from GRACE satellites.
 :::
+
+```{=html}
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var items = document.querySelectorAll('.timeline li');
+  items.forEach(function (li) {
+    var tag = li.querySelector('.tag');
+    var m = tag && tag.className.match(/t-(\w+)/);
+    li.dataset.type = m ? m[1] : '';
+  });
+  document.querySelectorAll('.news-filter button').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('.news-filter button').forEach(function (b) { b.classList.remove('on'); });
+      btn.classList.add('on');
+      var want = btn.dataset.f.split(' ');
+      items.forEach(function (li) { li.hidden = !(want[0] === 'all' || want.indexOf(li.dataset.type) > -1); });
+      document.querySelectorAll('section.level2').forEach(function (sec) {
+        sec.hidden = sec.querySelectorAll('.timeline li:not([hidden])').length === 0;
+      });
+    });
+  });
+});
+</script>
+```
