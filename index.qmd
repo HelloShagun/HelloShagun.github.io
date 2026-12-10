@@ -1,0 +1,94 @@
+---
+pagetitle: "Shagun Garg"
+body-classes: home
+---
+
+```{=html}
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <img class="hero-photo" src="images/profile.jpg" alt="Portrait of Shagun Garg">
+  <div class="hero-text">
+    <p class="eyebrow">Earth Observation · Water · University of Cambridge</p>
+    <h1 class="hero-name">Shagun Garg</h1>
+    <p class="hero-intro">I use satellites and AI to map floods, lakes and sinking cities, and turn what they reveal into evidence for better water management.</p>
+    <p class="hero-links">Read my bio <a href="bio.html">here</a>.<br>Read my publications <a href="publications.html">here</a>.</p>
+    <div class="hero-icons">
+      <a href="https://scholar.google.com/citations?user=l-PspUEAAAAJ" aria-label="Google Scholar"><i class="bi bi-mortarboard-fill"></i></a>
+      <a href="https://www.linkedin.com/in/shagungarg1511" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      <a href="https://orcid.org/0000-0002-2594-2657" aria-label="ORCID"><i class="bi bi-person-badge"></i></a>
+      <a href="https://github.com/HelloShagun" aria-label="GitHub"><i class="bi bi-github"></i></a>
+      <a href="mailto:sg2009@cam.ac.uk" aria-label="Email"><i class="bi bi-envelope"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HIGHLIGHTS ================= -->
+<section class="highlights">
+  <div><span class="hl-label">Recognition</span><span class="hl-value">Geospatial World<br>Rising Star 2025</span></div>
+  <div><span class="hl-label">Award</span><span class="hl-value">Digital GreenTalents<br>2026</span></div>
+  <div><span class="hl-label">Funding</span><span class="hl-value"><a class="hl-link" href="awards.html">£280k+ in grants<br>&amp; scholarships</a></span></div>
+  <div><span class="hl-label">Featured by</span><span class="hl-value">BBC · Nature India<br>Mongabay</span></div>
+</section>
+
+<!-- ================= NEWS ================= -->
+<section class="block">
+  <div class="block-head"><p class="block-title">News</p><a class="block-more" href="news.html">All news</a></div>
+  <ul class="news-list">
+    <li><span class="nd">2026</span><span>Received the <strong>Digital GreenTalents Award</strong> from the German Federal Ministry of Research, Technology and Space.</span></li>
+    <li><span class="nd">2026</span><span>Oral talk at <strong>IGARSS 2026</strong> on updating UK lake inventories; co-convened the Inland Waters session.</span></li>
+    <li><span class="nd">2026</span><span>Visiting researcher with the Global Rivers Group at <strong>Virginia Tech</strong>, working on geospatial foundation models.</span></li>
+    <li><span class="nd">2026</span><span>Became an affiliate of Cambridge's <strong>Institute of Computing for Climate Science</strong>.</span></li>
+    <li><span class="nd">2026</span><span>New paper on AI for clean rivers, lakes and seas in England, in <em>Environmental Science &amp; Technology</em>.</span></li>
+    <li><span class="nd">2025</span><span>Named one of the <strong>Geospatial World 50 Rising Stars</strong> in Madrid.</span></li>
+    <li><span class="nd">2025</span><span>Started as Co-PI and lead researcher on an <strong>ESA EO AFRICA</strong> project on lake information.</span></li>
+    <li><span class="nd">2024</span><span>Paper on Sentinel-1 flood detection in arid regions published in <em>Remote Sensing of Environment</em>.</span></li>
+  </ul>
+</section>
+
+<!-- ================= RESEARCH ================= -->
+<section class="block">
+  <div class="block-head"><p class="block-title">Research</p><a class="block-more" href="research.html">All research</a></div>
+  <div class="tiles">
+    <a class="tile" href="research.html#floods">
+      <img src="images/research/flood_after.jpg" alt="">
+      <span class="tile-title">Floods from radar</span>
+      <span class="tile-sub">SAR + InSAR coherence</span>
+    </a>
+    <a class="tile" href="research.html#projects">
+      <img src="images/research/delhi_map.jpg" alt="">
+      <span class="tile-title">Sinking cities</span>
+      <span class="tile-sub">InSAR subsidence in Delhi</span>
+    </a>
+    <a class="tile" href="research.html#lakes">
+      <img src="images/research/lakes_2020.jpg" alt="">
+      <span class="tile-title">Lakes at scale</span>
+      <span class="tile-sub">Foundation models · ESA</span>
+    </a>
+  </div>
+</section>
+
+<!-- ================= AFFILIATIONS & FUNDING ================= -->
+<section class="logos" aria-label="Affiliations and funding">
+  <p class="logos-title">Affiliations &amp; funding</p>
+  <div class="logo-row">
+    <img src="images/logos/cambridge.png" alt="University of Cambridge">
+    <img src="images/logos/vt.svg" alt="Virginia Tech">
+    <img class="lg-sq" src="images/logos/esa.svg" alt="European Space Agency">
+    <img class="lg-sq" src="images/logos/eoafrica.png" alt="ESA EO AFRICA">
+    <img src="images/logos/gfz.png" alt="GFZ Helmholtz Centre for Geosciences">
+    <img class="lg-wide" src="images/logos/helmholtz.svg" alt="Helmholtz Association">
+    <img src="images/logos/luh.svg" alt="Leibniz University Hannover">
+    <img class="lg-sq" src="images/logos/ipi.png" alt="Institute of Photogrammetry and GeoInformation (IPI), Leibniz University Hannover">
+    <img src="images/logos/iitb.svg" alt="IIT Bombay">
+    <img src="images/logos/iitr.svg" alt="IIT Roorkee">
+    <img src="images/logos/unu.svg" alt="United Nations University">
+  </div>
+  <p class="logos-sub">Funded by</p>
+  <div class="logo-row logo-row-fund">
+    <img src="images/logos/epsrc.png" alt="UKRI Engineering and Physical Sciences Research Council">
+    <img src="images/logos/bmftr.svg" alt="German Federal Ministry of Research, Technology and Space">
+    <img class="lg-sq" src="images/logos/bp.svg" alt="BP">
+    <img src="images/logos/daad.svg" alt="DAAD German Academic Exchange Service">
+  </div>
+</section>
+```

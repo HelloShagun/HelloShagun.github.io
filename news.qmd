@@ -1,0 +1,81 @@
+---
+title: "News"
+pagetitle: "News – Shagun Garg"
+body-classes: newspage
+---
+
+::: {.news-intro}
+Papers, talks, awards, press and other milestones. To add an item, copy a line and put it at the top of its year.
+:::
+
+## 2026 {.year}
+
+::: {.timeline}
+- [Award]{.tag .t-award} Received the **Digital GreenTalents Award** from the German Federal Ministry of Research, Technology and Space.
+- [Talk]{.tag .t-talk} Oral presentation at **IGARSS 2026**: *Updating static lake inventories with semi-supervised learning and Sentinel-2: a UK-wide demonstration*.
+- [Service]{.tag .t-service} Co-convened the **Inland Waters** session at IGARSS 2026.
+- [Role]{.tag .t-role} Visiting researcher with the Global Rivers Group at **Virginia Tech**, working on geospatial foundation models for surface water.
+- [Role]{.tag .t-role} Became an affiliate of Cambridge's **Institute of Computing for Climate Science (ICCS)**.
+- [Paper]{.tag .t-paper} *Diving into AI? Exploring the potential for AI to help deliver clean rivers, lakes and seas in England* published in **Environmental Science & Technology**.
+- [Paper]{.tag .t-paper} *Making mega-infrastructure visible in climate–conflict research* accepted in **Environment and Security**.
+- [Paper]{.tag .t-paper} Three manuscripts submitted: small urban lake mapping (**RSE**), adaptive coherence for arid flood mapping (**PFG**), and carbon flux mapping on the Tibetan Plateau with Nithin D. Pillai et al. (**Agricultural and Forest Meteorology**).
+- [Teaching]{.tag .t-teach} Tutor for Remote Sensing in Civil Engineering, Downing College, Cambridge.
+:::
+
+## 2025 {.year}
+
+::: {.timeline}
+- [Award]{.tag .t-award} Named one of the **Geospatial World 50 Rising Stars** at the Geospatial World Forum in Madrid.
+- [Role]{.tag .t-role} Started as **Co-PI and lead researcher** on an ESA EO AFRICA Research and Development Facility project on lake information.
+- [Talk]{.tag .t-talk} Presented *Optical and SAR fusion gives more robust and more frequent lake maps* at the **ESA Living Planet Symposium**.
+- [Service]{.tag .t-service} Co-convened **EGU 2025** session HS6.5, Remote Sensing for Surface Water and Flood Dynamics.
+- [Teaching]{.tag .t-teach} Tutor for Digital Mapping in Civil Engineering, Downing College, Cambridge.
+:::
+
+## 2024 {.year}
+
+::: {.timeline}
+- [Paper]{.tag .t-paper} *Unlocking the full potential of Sentinel-1 for flood detection in arid regions* published in **Remote Sensing of Environment**.
+- [Paper]{.tag .t-paper} *Automatic flood detection from Sentinel-1 data using a nested UNet model and a NASA benchmark dataset* published in **PFG**.
+- [Paper]{.tag .t-paper} *Sustainability Nexus AID: landslides and land subsidence* published in **Sustainability Nexus Forum**.
+- [Role]{.tag .t-role} **Helmholtz AI** visiting scholar at the RS4GeoHZ Lab, GFZ Potsdam.
+- [Award]{.tag .t-award} Won the **Best IMPACT Pitch Award**, OpenInnoTrain Impact Master Class, Cambridge.
+- [Award]{.tag .t-award} Our Delhi paper listed among the **top 5 most downloaded sustainability papers** in Scientific Reports.
+- [Talk]{.tag .t-talk} Talks at **IEEE InGARSS** (flood mapping with amplitude and coherence) and the **AGU Fall Meeting** (UNU Nexus AID programme).
+- [Writing]{.tag .t-write} *Understanding Earth's Thirst and Our Role*, Geographische Rundschau (Westermann); *Towards Global Flood Mapping from Space*, Cambridge newsletter.
+- [Teaching]{.tag .t-teach} Tutor for Remote Sensing for Disaster Resilience, Downing College, Cambridge.
+:::
+
+## 2023 {.year}
+
+::: {.timeline}
+- [Press]{.tag .t-press} Our Delhi subsidence work featured by the **BBC**: *How a Delhi district stopped the ground from sinking*.
+- [Award]{.tag .t-award} **3rd prize** in the NASA-ETCI & IEEE GRSS Flood Detection Challenge.
+- [Award]{.tag .t-award} **Outstanding Presentation Award**, IEEE MIGARS, Hyderabad.
+- [Role]{.tag .t-role} Started my **PhD** in Remote Sensing in Water Management at the University of Cambridge.
+- [Role]{.tag .t-role} Visiting researcher at the Hazard's Busters Lab, **IIT Roorkee**, on machine learning for flood mapping.
+- [Talk]{.tag .t-talk} Presented InSAR monitoring of the **Joshimath** subsidence at the IUGG General Assembly.
+- [Writing]{.tag .t-write} *If We're Smart About Water, We Can Stop Our Cities Sinking* (The Wire Science); *Delhi, Sinking?* (India Water Portal).
+:::
+
+## 2022 {.year}
+
+::: {.timeline}
+- [Paper]{.tag .t-paper} *Tracking hidden crisis in India's capital from space* published in **Scientific Reports**.
+- [Press]{.tag .t-press} Covered by **Nature India**, **Mongabay**, **Hindustan Times**, **Phys.org**, Scroll, India Times, Aaj Tak, Zee News and DNA India.
+- [Award]{.tag .t-award} **Sustainable Development Prize**, "Can Data Save the World", Digital Built Britain.
+- [Press]{.tag .t-press} Featured in Construction Management: *Saving the world one BIM hack at a time*.
+- [Talk]{.tag .t-talk} Presented land subsidence risk in India's National Capital Region at the **EGU General Assembly**.
+- [Role]{.tag .t-role} Researcher at **Fern.Lab**, Germany, on AgriSens: satellite data for resilient agriculture.
+:::
+
+## 2021 and earlier {.year}
+
+::: {.timeline}
+- [Role]{.tag .t-role} 2021: Joined the **University of Cambridge** (EPSRC FIBE2 CDT), supported by the Vice-Chancellor's Award and a BP research grant.
+- [Paper]{.tag .t-paper} 2021: *Multi-sensor analysis of coal-fire-induced land subsidence in Jharia* published in **IJAEOG**.
+- [Talk]{.tag .t-talk} 2021: Presented the sinking of Delhi NCR at **ESA FRINGE**.
+- [Role]{.tag .t-role} 2020: Researcher at **GFZ Potsdam**, improving SAR-based flood mapping.
+- [Award]{.tag .t-award} 2019: **DAAD scholarship** for a master's thesis at Leibniz University Hannover (InSAR subsidence in Delhi).
+- [Role]{.tag .t-role} 2018: Research intern at **IIT Bombay**, groundwater trends from GRACE satellites.
+:::

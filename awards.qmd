@@ -1,0 +1,42 @@
+---
+title: "Awards & Grants"
+pagetitle: "Awards & Grants – Shagun Garg"
+body-classes: awardspage
+---
+
+```{=html}
+<section class="aw-stats">
+  <div><span class="aw-num">£280k+</span><span class="aw-lbl">in competitive grants and scholarships</span></div>
+  <div><span class="aw-num">7</span><span class="aw-lbl">awards and honours</span></div>
+  <div><span class="aw-num">3</span><span class="aw-lbl">countries funding my research: UK, Germany, India</span></div>
+</section>
+
+<h2 class="aw-h">Grants &amp; scholarships</h2>
+<ul class="aw-list">
+  <li><span class="aw-yr">2021–26</span><span class="aw-main"><strong>EPSRC FIBE2 CDT Scholarship</strong><em>University of Cambridge · UKRI Engineering and Physical Sciences Research Council</em></span><span class="aw-amt">£130,000</span></li>
+  <li><span class="aw-yr">2021–26</span><span class="aw-main"><strong>BP Research Grant</strong><em>BP International Ltd.</em></span><span class="aw-amt">£56,391</span></li>
+  <li><span class="aw-yr">2021–26</span><span class="aw-main"><strong>Vice-Chancellor's Award</strong><em>University of Cambridge</em></span><span class="aw-amt">£44,000</span></li>
+  <li><span class="aw-yr">2026</span><span class="aw-main"><strong>Digital GreenTalents</strong><em>German Federal Ministry of Research, Technology and Space</em></span><span class="aw-amt">£6,000</span></li>
+  <li><span class="aw-yr">2026</span><span class="aw-main"><strong>ICCS Affiliate Award</strong><em>Institute of Computing for Climate Science, University of Cambridge</em></span><span class="aw-amt">£6,000</span></li>
+  <li><span class="aw-yr">2024</span><span class="aw-main"><strong>Helmholtz Visiting Researcher Grant</strong><em>Helmholtz AI · GFZ Potsdam, Germany</em></span><span class="aw-amt">£8,400</span></li>
+  <li><span class="aw-yr">2019–20</span><span class="aw-main"><strong>DAAD Scholarship</strong><em>German Academic Exchange Service · Leibniz University Hannover</em></span><span class="aw-amt">£8,100</span></li>
+  <li><span class="aw-yr">2018–20</span><span class="aw-main"><strong>Master's Scholarship</strong><em>IIT Bombay, India</em></span><span class="aw-amt">£3,000</span></li>
+  <li><span class="aw-yr">2023–26</span><span class="aw-main"><strong>Conference travel grants</strong><em>IET (2025) · FIBE2 (2025, 2026) · EGU (2024) · IEEE MIGARS (2023) · IUGG (2023) · Wolfson College (2026)</em></span><span class="aw-amt">£21,000</span></li>
+</ul>
+
+<h2 class="aw-h">Research projects</h2>
+<ul class="aw-list">
+  <li><span class="aw-yr">2025–26</span><span class="aw-main"><strong>Co-PI and Lead Researcher, ESA EO AFRICA Research &amp; Development Facility</strong><em>Satellite-based Water Assessment for Holistic Integrated Lake Information</em></span><span class="aw-amt"></span></li>
+</ul>
+
+<h2 class="aw-h">Awards &amp; honours</h2>
+<ul class="aw-list">
+  <li><span class="aw-yr">2026</span><span class="aw-main"><strong>Digital GreenTalents Award</strong><em>German Federal Ministry of Research, Technology and Space</em></span><span class="aw-amt"></span></li>
+  <li><span class="aw-yr">2025</span><span class="aw-main"><strong>Geospatial World 50 Rising Stars</strong><em>Geospatial World Forum, Madrid</em></span><span class="aw-amt"></span></li>
+  <li><span class="aw-yr">2024</span><span class="aw-main"><strong>Best IMPACT Pitch Award</strong><em>OpenInnoTrain Impact Master Class, Cambridge</em></span><span class="aw-amt"></span></li>
+  <li><span class="aw-yr">2024</span><span class="aw-main"><strong>Top 5 most downloaded sustainability papers</strong><em>Scientific Reports (Nature Portfolio), for our 2022 Delhi paper</em></span><span class="aw-amt"></span></li>
+  <li><span class="aw-yr">2023</span><span class="aw-main"><strong>3rd Prize, Flood Detection Challenge</strong><em>NASA-ETCI &amp; IEEE GRSS</em></span><span class="aw-amt"></span></li>
+  <li><span class="aw-yr">2023</span><span class="aw-main"><strong>Outstanding Presentation Award</strong><em>IEEE MIGARS Conference, Hyderabad</em></span><span class="aw-amt"></span></li>
+  <li><span class="aw-yr">2022</span><span class="aw-main"><strong>Sustainable Development Prize, "Can Data Save the World"</strong><em>Digital Built Britain</em></span><span class="aw-amt"></span></li>
+</ul>
+```

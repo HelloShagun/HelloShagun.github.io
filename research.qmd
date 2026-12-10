@@ -1,0 +1,180 @@
+---
+title: "Research"
+pagetitle: "Research – Shagun Garg"
+page-layout: full
+body-classes: research
+---
+
+::: {.wrap}
+
+```{=html}
+<!-- ================= THE BIG PICTURE ================= -->
+<section class="vision">
+  <p class="kicker">The big picture</p>
+  <h2 class="vision-title">Water is changing faster than we can measure it. Satellites can close that gap.</h2>
+  <div class="vision-body">
+    <p>Floods are becoming more extreme, lakes are drying up or being restored, and cities are sinking as groundwater is pumped from beneath them. Yet much of the world's water is still poorly mapped: small lakes are missing from inventories, floods in deserts and cities go undetected, and subsidence is often noticed only once buildings crack.</p>
+    <p>My research builds scalable methods that turn freely available satellite data into reliable maps of water and its impacts, using radar (SAR and InSAR), optical imagery and, increasingly, geospatial foundation models. The aim is global, open environmental datasets that enable new science and help the people who manage water make better decisions.</p>
+  </div>
+  <div class="pillars">
+    <div><span class="p-num">01</span><span class="p-title">Observe</span><span class="p-text">Sentinel-1 radar, InSAR coherence and Sentinel-2 optical imagery: all-weather, day and night.</span></div>
+    <div><span class="p-num">02</span><span class="p-title">Learn</span><span class="p-text">Machine learning and foundation models that transfer across cities, countries and years.</span></div>
+    <div><span class="p-num">03</span><span class="p-title">Inform</span><span class="p-text">Open datasets and evidence for water managers, policymakers and the public.</span></div>
+  </div>
+</section>
+
+<!-- ================= COVERED BY ================= -->
+<section class="press-strip" aria-label="Media coverage">
+  <p class="press-label">My work has been covered by</p>
+  <div class="press-row">
+    <a href="#" aria-label="BBC"><img src="images/press/bbc.svg" alt="BBC"></a>                                   <!-- TODO article link -->
+    <a href="#" class="nature-lockup" aria-label="Nature India"><img src="images/press/nature.svg" alt="Nature"><span>India</span></a> <!-- TODO -->
+    <a href="#" aria-label="Mongabay"><img src="images/press/mongabay.jpg" alt="Mongabay"></a>                     <!-- TODO -->
+    <a href="#" aria-label="Hindustan Times"><img src="images/press/hindustantimes.svg" alt="Hindustan Times"></a> <!-- TODO -->
+    <a href="#" aria-label="The Wire"><img src="images/press/thewire.svg" alt="The Wire"></a>                      <!-- TODO -->
+  </div>
+</section>
+```
+
+::: {.panel-tabset .research-tabs}
+
+## Floods
+
+```{=html}
+<section class="flagship">
+  <div class="flag-text">
+    <h3>Finding floods where radar goes blind</h3>
+    <p class="takeaway">In deserts, dry sand and floodwater look almost the same to radar. Adding InSAR coherence makes the difference visible, and turns Sentinel-1 into a reliable flood mapper for arid regions.</p>
+    <dl class="facts-v">
+      <div><dt>Method</dt><dd>SAR backscatter + interferometric coherence</dd></div>
+      <div><dt>Where</dt><dd>Arid and semi-arid regions</dd></div>
+      <div><dt>Published</dt><dd>Remote Sensing of Environment, 2024</dd></div>
+    </dl>
+    <p class="links"><a href="#">Read the paper →</a></p> <!-- TODO DOI -->
+  </div>
+  <div class="flag-visual">
+    <div class="ba" style="--pos:50%">
+      <img src="images/research/flood_after.jpg" alt="Sistan region during flooding, floodwater in magenta">
+      <img class="ba-top" src="images/research/flood_before.jpg" alt="Sistan region before flooding">
+      <span class="ba-label ba-left">Before</span><span class="ba-label ba-right">During the flood</span>
+      <div class="ba-handle" aria-hidden="true"><span>⟷</span></div>
+      <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and during the flood" oninput="this.parentNode.style.setProperty('--pos', this.value + '%')">
+    </div>
+    <p class="caption">Sistan region. Drag to compare; floodwater appears in magenta.</p>
+  </div>
+</section>
+
+<h4 class="also">Also in this theme</h4>
+<ul class="more-list">
+  <li><span class="m-title">Automatic flood detection from Sentinel-1 with a nested UNet and a NASA benchmark</span><span class="m-meta">Ghosh et al. · PFG, 2024</span></li>
+  <li><span class="m-title">Adaptive interferometric coherence for flood mapping in arid regions</span><span class="m-meta">with S. F. Hotaki et al. · PFG (submitted)</span></li>
+  <li><span class="m-title">Flood mapping with combined Sentinel-1 amplitude and coherence</span><span class="m-meta">IEEE InGARSS, 2024</span></li>
+  <li><span class="m-title">3rd prize, NASA-ETCI &amp; IEEE GRSS Flood Detection Challenge</span><span class="m-meta">2023</span></li>
+  <li><span class="m-title">Improving SAR-based flood mapping methods</span><span class="m-meta">GFZ Potsdam · 2020–21</span></li>
+</ul>
+```
+
+## Land subsidence
+
+```{=html}
+<section class="flagship">
+  <div class="flag-text">
+    <h3>The hidden crisis under India's capital</h3>
+    <p class="takeaway">Using PS-InSAR on Sentinel-1 data, I measured the ground across Delhi millimetre by millimetre, and found whole neighbourhoods sinking as groundwater is pumped out.</p>
+    <p class="big-number">&gt;17 cm<span>/year</span></p>
+    <p class="big-number-label">subsidence in parts of Delhi</p>
+    <ul class="clean-list">
+      <li>Kapashera, Faridabad and Dwarka are the most affected areas</li>
+      <li>Subsidence is spreading towards the international airport</li>
+      <li>Groundwater extraction is the main cause</li>
+    </ul>
+    <p class="links"><a href="#">Read the paper (Scientific Reports) →</a></p> <!-- TODO -->
+  </div>
+  <div class="flag-visual">
+    <img class="flag-img" src="images/research/delhi_map.jpg" alt="InSAR map of land subsidence across Delhi; red shows the fastest sinking">
+    <p class="caption">Ground motion across Delhi NCR from Sentinel-1 PS-InSAR. Red shows the fastest sinking.</p>
+    <blockquote class="press-quote">“How a Delhi district stopped the ground from sinking”<cite>BBC, 2023</cite></blockquote>
+  </div>
+</section>
+
+<h4 class="also">Also in this theme</h4>
+<ul class="more-list">
+  <li><span class="m-title">Monitoring land subsidence in Joshimath, Uttarakhand, with InSAR</span><span class="m-meta">IUGG General Assembly, 2023</span></li>
+  <li><span class="m-title">Coal-fire-induced land subsidence in the Jharia coalfields</span><span class="m-meta">Karanam et al. · IJAEOG, 2021</span></li>
+  <li><span class="m-title">Land subsidence hazard, vulnerability and risk in India's National Capital Region</span><span class="m-meta">EGU General Assembly, 2022</span></li>
+  <li><span class="m-title">Landslides and land subsidence: UNU Nexus AID programme</span><span class="m-meta">United Nations University · AGU 2024, Sustainability Nexus Forum 2024</span></li>
+  <li><span class="m-title">The continuous sinking of Delhi NCR from Sentinel-1 time-series InSAR</span><span class="m-meta">ESA FRINGE, 2021</span></li>
+</ul>
+```
+
+## Lakes & reservoirs
+
+```{=html}
+<section class="flagship">
+  <div class="flag-text">
+    <h3>Watching lakes appear and vanish</h3>
+    <p class="takeaway">Small lakes store water, buffer floods and support life, yet most are missing from maps. I track them at scale by fusing radar and optical satellites, from UK ponds to reservoirs in Central Asia and lakes across Africa.</p>
+    <dl class="facts-v">
+      <div><dt>Project</dt><dd>ESA EO AFRICA lake information project (Co-PI)</dd></div>
+      <div><dt>Method</dt><dd>Sentinel-1 + Sentinel-2 fusion, semi-supervised learning</dd></div>
+      <div><dt>Presented</dt><dd>IGARSS 2026 (oral) · ESA Living Planet 2025</dd></div>
+    </dl>
+  </div>
+  <div class="flag-visual">
+    <div class="ba ba-wide" style="--pos:50%">
+      <img src="images/research/lakes_2024.jpg" alt="Lakes on the Iran–Afghanistan border in January 2024, almost dry">
+      <img class="ba-top" src="images/research/lakes_2020.jpg" alt="The same lakes in December 2020, full of water">
+      <span class="ba-label ba-left">Dec 2020</span><span class="ba-label ba-right">Jan 2024</span>
+      <div class="ba-handle" aria-hidden="true"><span>⟷</span></div>
+      <input type="range" min="0" max="100" value="50" aria-label="Drag to compare lakes in 2020 and 2024" oninput="this.parentNode.style.setProperty('--pos', this.value + '%')">
+    </div>
+    <p class="caption">Helmand basin, Iran–Afghanistan. After the Kamal Khan dam opened upstream in 2021, these lakes almost disappeared.</p>
+  </div>
+</section>
+
+<div class="cards cards-3">
+  <article class="card">
+    <div class="card-img"><img src="images/research/thumb_gfm.jpg" alt="Small water bodies in Virginia mapped by a foundation model"></div>
+    <p class="card-tag">Foundation models · Virginia Tech</p>
+    <h3>Foundation models for surface water</h3>
+    <p>Finding small water bodies that state inventories and OpenStreetMap miss.</p>
+  </article>
+  <article class="card">
+    <div class="card-img"><img src="images/research/thumb_urbanlakes.jpg" alt="Urban lakes in Bangalore, Phnom Penh and Johannesburg"></div>
+    <p class="card-tag">Optical · Machine learning</p>
+    <h3>Small urban lakes on three continents</h3>
+    <p>How well lake-mapping models transfer across Bangalore, Phnom Penh and Johannesburg.</p>
+  </article>
+  <article class="card">
+    <div class="card-img card-img-light"><img src="images/research/lake_timeseries.gif" alt="Animated chart of lake water area from Sentinel-1 and Sentinel-2"></div>
+    <p class="card-tag">SAR + optical fusion</p>
+    <h3>Every lake, every week</h3>
+    <p>Tracking lake area through clouds and monsoons by combining radar and optical data.</p>
+  </article>
+</div>
+
+<h4 class="also">Also in this theme</h4>
+<ul class="more-list">
+  <li><span class="m-title">Updating static lake inventories with semi-supervised learning: a UK-wide demonstration</span><span class="m-meta">IGARSS 2026 (oral)</span></li>
+  <li><span class="m-title">Do nature-based solutions work? Evidence from lake restoration</span><span class="m-meta">In preparation</span></li>
+  <li><span class="m-title">Monitoring nature-based water interventions with remote sensing</span><span class="m-meta">PhD project, University of Cambridge</span></li>
+</ul>
+```
+
+## Collaborations
+
+```{=html}
+<p class="tab-intro">Work with colleagues beyond my core themes, from carbon fluxes to water policy.</p>
+<ul class="more-list">
+  <li><span class="m-title">Carbon flux mapping in an alpine ecosystem on the Tibetan Plateau</span><span class="m-meta">with Nithin D. Pillai et al. · Agricultural and Forest Meteorology (submitted)</span></li>
+  <li><span class="m-title">Can AI help deliver clean rivers, lakes and seas in England?</span><span class="m-meta">Borgomeo et al. · Environmental Science &amp; Technology, 2026</span></li>
+  <li><span class="m-title">Making mega-infrastructure visible in climate–conflict research</span><span class="m-meta">Borgomeo et al. · Environment and Security (accepted)</span></li>
+  <li><span class="m-title">AgriSens: satellite data for resilient agricultural systems</span><span class="m-meta">Fern.Lab, Germany · 2022–23</span></li>
+  <li><span class="m-title">Long-term groundwater storage trends from GRACE satellites</span><span class="m-meta">H-MERS Lab, IIT Bombay · 2018–19</span></li>
+  <li><span class="m-title">Young Professional, UNOOSA Space4Water initiative</span><span class="m-meta">United Nations Office for Outer Space Affairs</span></li>
+</ul>
+```
+
+:::
+
+:::

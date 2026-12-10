@@ -1,0 +1,47 @@
+---
+title: "Publications"
+---
+
+Full list on [Google Scholar](https://scholar.google.com/citations?user=l-PspUEAAAAJ).
+
+## Journal articles
+
+::: {.pub}
+[Diving into AI? Exploring the potential for AI to help deliver clean rivers, lakes and seas in England]{.pub-title}<br>
+[Borgomeo, E., Billari, C. G., **Garg, S.**, Girona-Mata, M., Tlhomole, J., Marinoni, A. · *Environmental Science & Technology*, 2026]{.pub-meta}
+:::
+
+::: {.pub}
+[Unlocking the full potential of Sentinel-1 for flood detection in arid regions]{.pub-title}<br>
+[**Garg, S.**, Dasgupta, A., Motagh, M., Martinis, S., Selvakumaran, S. · *Remote Sensing of Environment* 315, 114417, 2024]{.pub-meta}
+:::
+
+::: {.pub}
+[Automatic flood detection from Sentinel-1 data using a nested UNet model and a NASA benchmark dataset]{.pub-title}<br>
+[Ghosh, B., **Garg, S.**, Motagh, M., Martinis, S. · *PFG – Journal of Photogrammetry, Remote Sensing and Geoinformation Science* 92, 1–18, 2024]{.pub-meta}
+:::
+
+::: {.pub}
+[Sustainability Nexus AID: landslides and land subsidence]{.pub-title}<br>
+[Motagh, M., **Garg, S.**, Cigna, F., Teatini, P., Bhardwaj, A., Matin, M. A., Zarei, A., Madani, K. · *Sustainability Nexus Forum* 32, 12, 2024]{.pub-meta}
+:::
+
+::: {.pub}
+[Tracking hidden crisis in India's capital from space: implications of unsustainable groundwater use]{.pub-title}<br>
+[**Garg, S.**, Motagh, M., Indu, J., Karanam, V. · *Scientific Reports* 12, 651, 2022]{.pub-meta}
+:::
+
+::: {.pub}
+[Multi-sensor remote sensing analysis of coal fire induced land subsidence in Jharia Coalfields, Jharkhand, India]{.pub-title}<br>
+[Karanam, V., Motagh, M., **Garg, S.**, Jain, K. · *International Journal of Applied Earth Observation and Geoinformation* 102, 102439, 2021]{.pub-meta}
+:::
+
+## Selected conference talks
+
+- **Garg, S.** et al. Updating static lake inventories with semi-supervised learning and Sentinel-2: a UK-wide demonstration. *IGARSS*, 2026 (oral).
+- **Garg, S.** et al. Optical and SAR fusion gives more robust and more frequent lake maps. *ESA Living Planet Symposium*, 2025.
+- **Garg, S.** et al. Flood mapping using combined Sentinel-1 amplitude and interferometric coherence. *IEEE InGARSS*, 2024.
+- Motagh, M., **Garg, S.** et al. Introducing the UNU Nexus AID Programme: addressing landslides and land subsidence. *AGU Fall Meeting*, 2024.
+- **Garg, S.** et al. Monitoring land subsidence in Joshimath, Uttarakhand using InSAR. *IUGG General Assembly*, 2023.
+- **Garg, S.** et al. Assessment of land subsidence hazard, vulnerability and risk in India's National Capital Region. *EGU General Assembly*, 2022.
+- **Garg, S.**, Karanam, V., Motagh, M. The continuous sinking of National Capital Region, India. *ESA FRINGE*, 2021.

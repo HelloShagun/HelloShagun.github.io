@@ -1,0 +1,86 @@
+---
+title: "Biography"
+pagetitle: "Biography – Shagun Garg"
+body-classes: biopage
+---
+
+::: {.bio-intro}
+I am a PhD researcher in the Department of Engineering at the **University of Cambridge**, working where Earth observation, artificial intelligence and water management meet. I develop scalable methods to map freshwater systems, monitor environmental change and assess water-related risks. My longer-term goal is to build global environmental datasets that enable new science.
+
+My work combines SAR, InSAR coherence, optical imagery and geospatial foundation models. I have used them to detect floods in arid regions, reveal land subsidence in Delhi caused by groundwater over-use, and test whether lake restoration projects work.
+
+I have done research in India, Germany, the UK and the US, including at IIT Bombay, Leibniz University Hannover, GFZ Potsdam, Helmholtz AI and Virginia Tech. I am Co-PI on an ESA EO AFRICA project on lake information, and an affiliate of Cambridge's Institute of Computing for Climate Science.
+
+I received the Digital GreenTalents Award (2026) and was named one of the Geospatial World 50 Rising Stars (2025). My research has been featured by the BBC, Nature India and Mongabay.
+:::
+
+```{=html}
+<p class="bio-jump">
+  For my education, click <a href="#" data-tab="Education">here</a>.<br>
+  For my experience, click <a href="#" data-tab="Experience">here</a>.<br>
+  For service and teaching, click <a href="#" data-tab="Service">here</a>.
+</p>
+```
+
+::: {.panel-tabset .research-tabs .bio-tabs}
+
+## Education
+
+```{=html}
+<ul class="aw-list">
+  <li><span class="aw-yr">2023–26</span><span class="aw-main"><strong>PhD, Remote Sensing in Water Management</strong><em>University of Cambridge, UK</em></span><span class="aw-amt"></span></li>
+  <li><span class="aw-yr">2021–23</span><span class="aw-main"><strong>MRes, Sustainability and Resilience in the Built Environment</strong><em>University of Cambridge, UK</em></span><span class="aw-amt"></span></li>
+  <li><span class="aw-yr">2019–20</span><span class="aw-main"><strong>MSc (DAAD scholar), master's thesis at IPI</strong><em>Leibniz University Hannover, Germany</em></span><span class="aw-amt"></span></li>
+  <li><span class="aw-yr">2018–20</span><span class="aw-main"><strong>MEng, Civil Engineering</strong><em>Indian Institute of Technology Bombay, India</em></span><span class="aw-amt"></span></li>
+  <li><span class="aw-yr">2014–18</span><span class="aw-main"><strong>BEng, Civil Engineering</strong><em>Pantnagar University (GBPUAT), Uttarakhand, India</em></span><span class="aw-amt"></span></li>
+</ul>
+```
+
+## Experience
+
+```{=html}
+<ul class="aw-list">
+  <li><span class="aw-yr">2023–26</span><span class="aw-main"><strong>Doctoral Researcher, FIBE2 CDT</strong><em>University of Cambridge, UK · Monitoring nature-based water interventions using remote sensing</em></span><span class="aw-amt"></span></li>
+  <li><span class="aw-yr">2025–26</span><span class="aw-main"><strong>Co-PI and Lead Researcher, ESA EO AFRICA R&amp;D Facility</strong><em>Satellite-based Water Assessment for Holistic Integrated Lake Information</em></span><span class="aw-amt"></span></li>
+  <li><span class="aw-yr">2026</span><span class="aw-main"><strong>Visiting Researcher, Global Rivers Group</strong><em>Virginia Tech, USA · Surface water mapping with geospatial foundation models</em></span><span class="aw-amt"></span></li>
+  <li><span class="aw-yr">2026</span><span class="aw-main"><strong>Affiliate, Institute of Computing for Climate Science</strong><em>University of Cambridge, UK · Remote-sensing-based surface water mapping</em></span><span class="aw-amt"></span></li>
+  <li><span class="aw-yr">2024</span><span class="aw-main"><strong>Helmholtz AI Visiting Scholar, RS4GeoHZ Lab</strong><em>GFZ Potsdam, Germany · AI-based monitoring of surface-water dynamics with optical and SAR data</em></span><span class="aw-amt"></span></li>
+  <li><span class="aw-yr">2023</span><span class="aw-main"><strong>Visiting Researcher, Hazard's Busters Lab</strong><em>IIT Roorkee, India · Improving satellite-based flood mapping with machine learning</em></span><span class="aw-amt"></span></li>
+  <li><span class="aw-yr">2022–23</span><span class="aw-main"><strong>Researcher, Fern.Lab</strong><em>Germany · AgriSens: satellite data for resilient agricultural systems</em></span><span class="aw-amt"></span></li>
+  <li><span class="aw-yr">2020–21</span><span class="aw-main"><strong>Researcher</strong><em>GFZ Potsdam, Germany · Improving SAR-based flood mapping methods</em></span><span class="aw-amt"></span></li>
+  <li><span class="aw-yr">2019–20</span><span class="aw-main"><strong>Visiting Researcher (DAAD Fellow), IPI</strong><em>Leibniz University Hannover, Germany · Land subsidence risk in Delhi using InSAR</em></span><span class="aw-amt"></span></li>
+  <li><span class="aw-yr">2018–19</span><span class="aw-main"><strong>Research Intern, H-MERS Lab</strong><em>IIT Bombay, India · Long-term groundwater storage trends from GRACE satellites</em></span><span class="aw-amt"></span></li>
+</ul>
+```
+
+## Service
+
+```{=html}
+<ul class="aw-list">
+  <li><span class="aw-yr">2025–26</span><span class="aw-main"><strong>Session co-convener</strong><em>EGU 2025, Remote Sensing for Surface Water and Flood Dynamics (HS6.5) · IGARSS 2026, Inland Waters (TU2.R1)</em></span><span class="aw-amt"></span></li>
+  <li><span class="aw-yr">Ongoing</span><span class="aw-main"><strong>Reviewer, 30+ manuscripts</strong><em>Communications Earth &amp; Environment · Remote Sensing of Environment · ISPRS Journal · IEEE TGRS</em></span><span class="aw-amt"></span></li>
+  <li><span class="aw-yr">Ongoing</span><span class="aw-main"><strong>Young Professional, UNOOSA Space4Water</strong><em>Stakeholder engagement and knowledge-sharing on space for water</em></span><span class="aw-amt"></span></li>
+  <li><span class="aw-yr">Ongoing</span><span class="aw-main"><strong>Team member, UNU Nexus AID programme</strong><em>Bridging academia, policy and communities on landslides and land subsidence</em></span><span class="aw-amt"></span></li>
+  <li><span class="aw-yr">Member</span><span class="aw-main"><strong>Professional societies</strong><em>EGU · AGU · IEEE GRSS · IET</em></span><span class="aw-amt"></span></li>
+</ul>
+<p class="also">Teaching</p>
+<ul class="aw-list">
+  <li><span class="aw-yr">2024–26</span><span class="aw-main"><strong>Tutor, Downing College, Cambridge</strong><em>Remote Sensing in Civil Engineering (2026) · Digital Mapping in Civil Engineering (2025) · Remote Sensing for Disaster Resilience (2024)</em></span><span class="aw-amt"></span></li>
+  <li><span class="aw-yr">2018–20</span><span class="aw-main"><strong>Teaching Assistant</strong><em>Remote Sensing, Leibniz University Hannover (2020) · Fluid Mechanics (2019) and Geodesy Lab (2018), IIT Bombay</em></span><span class="aw-amt"></span></li>
+</ul>
+```
+
+:::
+
+```{=html}
+<script>
+document.querySelectorAll('.bio-jump [data-tab]').forEach(function (link) {
+  link.addEventListener('click', function (e) {
+    e.preventDefault();
+    var tab = Array.from(document.querySelectorAll('.bio-tabs [role="tab"]'))
+      .find(function (t) { return t.textContent.trim() === link.dataset.tab; });
+    if (tab) { tab.click(); tab.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+  });
+});
+</script>
+```

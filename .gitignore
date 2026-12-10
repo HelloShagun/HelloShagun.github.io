@@ -1,0 +1,6 @@
+/.quarto/
+*_files/
+.DS_Store
+Thumbs.db
+
+**/*.quarto_ipynb
